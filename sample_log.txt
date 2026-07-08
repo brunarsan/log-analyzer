@@ -1,0 +1,15 @@
+2026-07-01 08:12:03 INFO Sistema iniciado com sucesso
+2026-07-01 08:15:41 INFO Usuário joao.silva realizou login
+2026-07-01 08:20:17 WARNING Uso de memória acima de 80%
+2026-07-01 08:22:09 ERROR Falha ao conectar com banco de dados SQL
+2026-07-01 08:22:15 ERROR Timeout na conexão com servidor de autenticação
+2026-07-01 08:30:02 INFO Backup diário concluído
+2026-07-01 09:01:44 WARNING Disco com 90% de uso
+2026-07-01 09:15:30 INFO Usuário maria.souza realizou login
+2026-07-01 09:20:11 ERROR Acesso negado para usuário desconhecido
+2026-07-01 09:45:00 INFO Rotina de verificação de segurança executada
+2026-07-01 10:02:19 WARNING Tentativa de login falhou 3 vezes seguidas
+2026-07-01 10:05:47 ERROR Falha ao conectar com banco de dados SQL
+2026-07-01 10:30:00 INFO Sistema em operação normal
+2026-07-01 11:00:00 CRITICAL Serviço de autenticação fora do ar
+2026-07-01 11:02:33 INFO Serviço de autenticação restabelecido
